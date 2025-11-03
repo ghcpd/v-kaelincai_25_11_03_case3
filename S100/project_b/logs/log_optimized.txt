@@ -1,0 +1,3 @@
+[OPTIMISED] normal_small: mean=0.012ms, ops=10, speedup=1.01x
+[OPTIMISED] edge_large_uniform: mean=1.713ms, ops=2515, speedup=201.62x
+[OPTIMISED] high_variance: mean=0.018ms, ops=17, speedup=0.99x

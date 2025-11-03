@@ -1,0 +1,39 @@
+{
+  "iterations": 5,
+  "timestamp": "2025-11-03T05:34:34Z",
+  "cases": [
+    {
+      "case": "normal_small",
+      "records": 6,
+      "k": 2,
+      "mean_runtime_ms": 0.012039998546242714,
+      "stdev_runtime_ms": 0.003680556661067571,
+      "last_reported_runtime_ms": 0.004999921657145023,
+      "operations": 36,
+      "operations_per_record": 6.0,
+      "expected_operation_ceiling": 36
+    },
+    {
+      "case": "edge_large_uniform",
+      "records": 2400,
+      "k": 5,
+      "mean_runtime_ms": 345.3670200193301,
+      "stdev_runtime_ms": 35.028739208062035,
+      "last_reported_runtime_ms": 295.2072999905795,
+      "operations": 5760000,
+      "operations_per_record": 2400.0,
+      "expected_operation_ceiling": 5760000
+    },
+    {
+      "case": "high_variance",
+      "records": 12,
+      "k": 3,
+      "mean_runtime_ms": 0.0179799972102046,
+      "stdev_runtime_ms": 0.0016252662203887355,
+      "last_reported_runtime_ms": 0.01109996810555458,
+      "operations": 144,
+      "operations_per_record": 12.0,
+      "expected_operation_ceiling": 144
+    }
+  ]
+}

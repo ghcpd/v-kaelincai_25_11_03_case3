@@ -1,0 +1,24 @@
+{
+  "generated_at": "2025-11-03T05:35:18Z",
+  "project_a": {
+    "total_cases": 3,
+    "successes": 3,
+    "accuracy": 1.0,
+    "edge_rate": 1.0,
+    "aggregate_runtime_seconds": 0.34539704001508653
+  },
+  "project_b": {
+    "total_cases": 3,
+    "successes": 3,
+    "accuracy": 1.0,
+    "edge_rate": 1.0,
+    "speedup": 67.87468413082692,
+    "optimized_median_runtime_seconds": 1.8119998276233674e-05,
+    "baseline_median_runtime_seconds": 1.79799972102046e-05
+  },
+  "delta": {
+    "accuracy_delta": 0.0,
+    "edge_rate_delta": 0.0,
+    "runtime_improvement_seconds": -1.400010660290718e-07
+  }
+}
