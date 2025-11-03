@@ -1,0 +1,11 @@
+Stress test summary (original)
+{
+  "average": 25.5,
+  "threshold_exceed_count": 200,
+  "moving_average_samples": [
+    13.0,
+    14.0,
+    15.0
+  ]
+}
+DurationSeconds=0.002713

@@ -1,0 +1,1 @@
+"""Optimized latency analysis package."""

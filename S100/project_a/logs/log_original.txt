@@ -1,3 +1,0 @@
-[BASELINE] normal_small: mean=0.012ms, ops=36
-[BASELINE] edge_large_uniform: mean=345.367ms, ops=5760000
-[BASELINE] high_variance: mean=0.018ms, ops=144

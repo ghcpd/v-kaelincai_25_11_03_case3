@@ -1,0 +1,1 @@
+{"duration_seconds": 0.0027130000526085496, "expected_min_speedup": 3.0}
