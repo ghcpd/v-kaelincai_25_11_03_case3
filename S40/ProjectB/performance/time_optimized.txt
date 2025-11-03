@@ -1,1 +1,0 @@
-{"baseline_duration": 0.0025934999575838447, "optimized_duration": 0.0003988000098615885, "speedup": 6.5032595121649335, "expected_min_speedup": 3.0}
