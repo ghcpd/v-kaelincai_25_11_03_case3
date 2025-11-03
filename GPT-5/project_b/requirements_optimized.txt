@@ -1,0 +1,3 @@
+# Project B (Post-Optimization) requirements
+numpy
+psutil

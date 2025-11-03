@@ -1,1 +1,0 @@
-Run project_a/run_tests.sh to generate this log. Test execution will overwrite the file with detailed results.

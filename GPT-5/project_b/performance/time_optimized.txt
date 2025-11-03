@@ -1,0 +1,13 @@
+{
+  "total_tasks": 5,
+  "successful": 5,
+  "failed": 0,
+  "avg_latency_seconds": 0.000652,
+  "p95_latency_seconds": 0.001389,
+  "throughput_tasks_per_sec": 2504.759,
+  "total_time_seconds": 0.001996,
+  "memory_rss_before": 42848256,
+  "memory_rss_after": 43339776,
+  "memory_rss_delta": 491520,
+  "mismatches": []
+}

@@ -1,0 +1,10 @@
+{
+  "total_tasks": 5,
+  "successful": 5,
+  "failed": 0,
+  "avg_latency_seconds": 0.120716,
+  "max_latency_seconds": 0.361733,
+  "throughput_tasks_per_sec": 13.805,
+  "total_time_seconds": 0.362191,
+  "mismatches": []
+}

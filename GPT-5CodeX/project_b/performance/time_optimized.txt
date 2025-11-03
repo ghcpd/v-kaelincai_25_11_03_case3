@@ -1,1 +1,0 @@
-Run project_b/run_tests.sh to populate this performance summary. Automated tests will overwrite with JSON metrics.

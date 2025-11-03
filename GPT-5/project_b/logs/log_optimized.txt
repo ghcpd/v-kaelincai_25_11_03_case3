@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "id": "small",
+      "sum_squares": 79,
+      "top3": [
+        5,
+        4,
+        3
+      ],
+      "prime_count": 4,
+      "error": null,
+      "_latency_seconds": 0.000433
+    },
+    {
+      "id": "large_range",
+      "sum_squares": 2668667000,
+      "top3": [
+        2000,
+        1999,
+        1998
+      ],
+      "prime_count": 303,
+      "error": null,
+      "_latency_seconds": 0.001389
+    },
+    {
+      "id": "many_duplicates",
+      "sum_squares": 51087,
+      "top3": [
+        7,
+        11,
+        16
+      ],
+      "prime_count": 841,
+      "error": null,
+      "_latency_seconds": 0.000135
+    },
+    {
+      "id": "missing_numbers",
+      "sum_squares": null,
+      "top3": null,
+      "prime_count": null,
+      "error": "numbers must be a list[int]"
+    },
+    {
+      "id": "wrong_type_numbers",
+      "sum_squares": null,
+      "top3": null,
+      "prime_count": null,
+      "error": "numbers must be a list[int]"
+    }
+  ],
+  "summary": {
+    "total_tasks": 5,
+    "successful": 5,
+    "failed": 0,
+    "avg_latency_seconds": 0.000652,
+    "p95_latency_seconds": 0.001389,
+    "throughput_tasks_per_sec": 2504.759,
+    "total_time_seconds": 0.001996,
+    "memory_rss_before": 42848256,
+    "memory_rss_after": 43339776,
+    "memory_rss_delta": 491520,
+    "mismatches": []
+  }
+}
