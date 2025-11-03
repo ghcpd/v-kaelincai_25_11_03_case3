@@ -1,2 +1,0 @@
-# Project A (Pre-Optimization) requirements
-# Intentionally minimal; no numpy or psutil to highlight lack of optimized libs.

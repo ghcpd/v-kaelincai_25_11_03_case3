@@ -1,4 +1,0 @@
-{
-	"description": "Copy pointer to shared test_data.json; use root file for actual tasks.",
-	"tasks_ref": "../..//test_data.json"
-}
